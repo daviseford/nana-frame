@@ -2,47 +2,31 @@
   "name": "nana-frame",
   "version": "0.1.0",
   "private": true,
-  "homepage": "./",
   "dependencies": {
-    "aws-sdk": "2.725.0",
-    "axios": "0.19.2",
+    "@aws-sdk/client-s3": "^3.1199.0",
+    "@aws-sdk/credential-provider-cognito-identity": "^3.973.4",
+    "axios": "^1.23.0",
     "bootstrap": "4.5.0",
     "core-js": "3.6.5",
-    "lodash": "4.17.19",
+    "lodash": "4.18.1",
     "react": "16.13.1",
     "react-awesome-slider": "4.1.0",
     "react-dom": "16.13.1",
-    "react-router-dom": "5.2.0",
-    "react-scripts": "3.4.1",
-    "typescript": "3.9.7"
+    "react-router-dom": "5.2.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "vite",
+    "build": "tsc && vite build",
     "up": "yarn upgrade-interactive --latest"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": {
-    "production": [
-      "cover 99.5%",
-      "last 2 version",
-      "not dead"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
   },
   "devDependencies": {
     "@types/core-js": "2.5.3",
-    "@types/jest": "26.0.8",
     "@types/lodash": "4.14.158",
     "@types/node": "14.0.27",
     "@types/react": "16.9.43",
     "@types/react-dom": "16.9.8",
-    "@types/react-router-dom": "5.1.5"
+    "@types/react-router-dom": "5.1.5",
+    "typescript": "5.9.3",
+    "vite": "^8.4.6"
   }
 }
